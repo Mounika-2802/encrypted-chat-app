@@ -1,0 +1,4 @@
+hi
+how are you
+im terminal 2
+hello terminal 2
