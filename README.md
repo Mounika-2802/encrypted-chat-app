@@ -46,11 +46,17 @@ python client.py
 
 encrypted-chat-app/
 │
+
 ├── server.py
+
 ├── client.py
+
 ├── crypto_utils.py
+
 ├── requirements.txt
+
 ├── README.md
+
 └── chat_log.txt
 
 * server.py → Handles connections
