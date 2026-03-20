@@ -45,6 +45,7 @@ python client.py
 ## 📂 Project Structure
 
 encrypted-chat-app/
+
 │
 
 ├── server.py
